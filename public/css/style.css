@@ -1,5 +1,6 @@
 .title-container{
     display: flex;
+    flex-direction: column;
     width: 95vw;
     height: 95vh;
     margin-top: 2.5vh;
@@ -12,6 +13,12 @@
 
 .title-container h1{
     text-align: center;
-    font-size: 12vw;
+    font-size: 10vw;
     transform: translateY(-10%);
+    margin: 0px;
+}
+
+.title-container a{
+    text-align: center;
+    font-size: 10vw;
 }
