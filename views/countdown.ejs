@@ -8,7 +8,7 @@
 
     <body class="main-page">
         <div class="title-container">
-            <p id="clock"><%= `${(nextHour-currentHour).toString().padStart(2, "0")}:${(59-currentMinute).toString().padStart(2, "0")}:${(59-currentSecond).toString().padStart(2, "0")}` %></p>
+            <p id="clock"><%= "00:00:00" %></p>
             <script>
                 setInterval(() => {
                     currentTime = new Date(Date.now());
