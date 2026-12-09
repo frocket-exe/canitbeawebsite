@@ -11,6 +11,10 @@ app.get('/', (req, res) => {
     res.render('home');
 });
 
+app.get('/countdown', (req, res) => {
+    res.render('countdown');
+});
+
 app.listen(port, () => {
     console.log(`Listening on port ${port}`)
 });

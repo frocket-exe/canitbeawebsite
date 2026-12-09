@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <title>Countdown</title>
+        <link rel="stylesheet" type="text/css" href="/css/style.css?v=1.0.2" />
+    </head>
+
+    <body class="main-page">
+        <div class="title-container">
+            <p id="clock"><%= `${(nextHour-currentHour).toString().padStart(2, "0")}:${(59-currentMinute).toString().padStart(2, "0")}:${(59-currentSecond).toString().padStart(2, "0")}` %></p>
+            <script>
+                setInterval(() => {
+                    currentTime = new Date(Date.now());
+                    currentHour = currentTime.getHours();
+                    currentMinute = currentTime.getMinutes();
+                    currentSecond = currentTime.getSeconds();
+                    if (currentHour < 13)
+                    {
+                        nextHour = 13;
+                    } else
+                    {
+                        nextHour = 17;
+                    }
+                    document.getElementById("clock").textContent = `${(nextHour-currentHour-1).toString().padStart(2, "0")}:${(59-currentMinute).toString().padStart(2, "0")}:${(59-currentSecond).toString().padStart(2, "0")}`;
+                }, 1000);
+            </script>
+        </div>
+    </body>
+
+
+</html>
